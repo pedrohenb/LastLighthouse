@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 04cbeeedbe3f6ef4fae46cd6ea54c5a2, type: 3}
+  m_Name: BeamData
+  m_EditorClassIdentifier: Assembly-CSharp::BeamData
+  beamRange: 24.9
+  beamAngle: 54.8
+  burnDPS: 2
+  slowFactor: 0.6
+  rotationSpeed: 45
+  targetLockDuration: 2
+  captainProximityWeight: 5
+  lighthouseProximityWeight: 3
+  crawlerPriority: 1
+  spitterPriority: 2
+  brutePriority: 4
+  wraithPriority: 5
+  momentumWeight: 3
+  fuelPerSecond: 0.2
+  beamPivotY: 9.42
+  useSpotlight: 1
+  spotlightColor: {r: 1, g: 0.92, b: 0.7, a: 1}
+  spotlightIntensity: 135.9
+  spotlightRange: 56.4
+  useVolumetricCone: 1
+  coneBaseColor: {r: 1, g: 0.9, b: 0.5, a: 0.06}
+  coneTipColor: {r: 1, g: 0.85, b: 0.3, a: 0}
+  coneSegments: 24
+  useInteriorGlow: 1
+  glowColor: {r: 1, g: 0.85, b: 0.4, a: 1}
+  glowIntensity: 11.2
+  glowRange: 6.31
+  glowPulseAmount: 0.15

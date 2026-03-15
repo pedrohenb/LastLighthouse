@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11b0b128df44a2848bc94413efe3e5a1, type: 3}
+  m_Name: Crossbow
+  m_EditorClassIdentifier: Assembly-CSharp::AttackData
+  attackType: 0
+  damage: 5
+  range: 7
+  cooldown: 1.2
+  coneHalfAngle: 60
+  slowFactor: 0.4
+  slowDuration: 0.5
+  projectileSpeed: 6
+  arcHeight: 3
+  beamBonusDamage: 3
+  vfxPrefab: {fileID: 168812, guid: c2d62f2fde0759941be25d8231ae1997, type: 3}
+  projectilePrefab: {fileID: 919132149155446097, guid: 97ddd4f8bbe4d974f9053706c5c69bbd, type: 3}
+  gizmoColor: {r: 1, g: 0.4, b: 0.2, a: 0.25}
+  gizmoSelectedColor: {r: 1, g: 0.4, b: 0.2, a: 0.5}

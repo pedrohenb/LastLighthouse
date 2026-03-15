@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42cfff92e34ab9b4f9d780619fd3ccef, type: 3}
+  m_Name: PlayerData
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerData
+  moveSpeed: 4
+  sprintMultiplier: 1.4
+  islandRadius: 18
+  sprintDuration: 5
+  sprintCooldown: 5
+  blindSelfDefenseRange: 3
+  attackRange: 7
+  repairRange: 3
+  repairPerSecond: 20
+  repairWoodCost: 1
+  repairCostInterval: 3
